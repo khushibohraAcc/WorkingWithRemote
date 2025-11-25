@@ -1,1 +1,3 @@
 Some text to file B
+Some text to file B and some more
+Adding some more text to file b
